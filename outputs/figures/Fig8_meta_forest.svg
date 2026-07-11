@@ -1,0 +1,70 @@
+<?xml version='1.0' encoding='UTF-8' ?>
+<svg xmlns='http://www.w3.org/2000/svg' xmlns:xlink='http://www.w3.org/1999/xlink' width='360.00pt' height='216.00pt' viewBox='0 0 360.00 216.00'>
+<g class='svglite'>
+<defs>
+  <style type='text/css'><![CDATA[
+    .svglite line, .svglite polyline, .svglite polygon, .svglite path, .svglite rect, .svglite circle {
+      fill: none;
+      stroke: #000000;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+      stroke-miterlimit: 10.00;
+    }
+    .svglite text {
+      white-space: pre;
+    }
+    .svglite g.glyphgroup path {
+      fill: inherit;
+      stroke: none;
+    }
+  ]]></style>
+</defs>
+<rect width='100%' height='100%' style='stroke: none; fill: #FFFFFF;'/>
+<defs>
+  <clipPath id='cpMC4wMHwzNjAuMDB8MC4wMHwyMTYuMDA='>
+    <rect x='0.00' y='0.00' width='360.00' height='216.00' />
+  </clipPath>
+</defs>
+<g clip-path='url(#cpMC4wMHwzNjAuMDB8MC4wMHwyMTYuMDA=)'>
+<rect x='0.00' y='0.00' width='360.00' height='216.00' style='stroke-width: 0.87; stroke: #FFFFFF; fill: #FFFFFF;' />
+</g>
+<defs>
+  <clipPath id='cpMjUuNzZ8MzU0LjAyfDUuOTh8MTg3Ljcw'>
+    <rect x='25.76' y='5.98' width='328.26' height='181.73' />
+  </clipPath>
+</defs>
+<g clip-path='url(#cpMjUuNzZ8MzU0LjAyfDUuOTh8MTg3Ljcw)'>
+<rect x='25.76' y='5.98' width='328.26' height='181.73' style='stroke-width: 0.87; stroke: none; fill: #FFFFFF;' />
+<line x1='243.72' y1='187.70' x2='243.72' y2='5.98' style='stroke-width: 1.07; stroke: #999999; stroke-dasharray: 5.69,5.69; stroke-linecap: butt;' />
+<line x1='78.55' y1='161.74' x2='173.80' y2='161.74' style='stroke-width: 1.07; stroke-linecap: butt;' />
+<line x1='40.68' y1='118.48' x2='145.22' y2='118.48' style='stroke-width: 1.07; stroke-linecap: butt;' />
+<line x1='210.35' y1='75.21' x2='302.82' y2='75.21' style='stroke-width: 1.07; stroke-linecap: butt;' />
+<line x1='252.41' y1='31.94' x2='339.10' y2='31.94' style='stroke-width: 1.07; stroke-linecap: butt;' />
+<circle cx='126.18' cy='161.74' r='2.84' style='stroke-width: 1.42; fill: #000000;' />
+<circle cx='92.93' cy='118.48' r='2.84' style='stroke-width: 1.42; fill: #000000;' />
+<circle cx='256.56' cy='75.21' r='2.84' style='stroke-width: 1.42; fill: #000000;' />
+<circle cx='295.76' cy='31.94' r='2.84' style='stroke-width: 1.42; fill: #000000;' />
+</g>
+<g clip-path='url(#cpMC4wMHwzNjAuMDB8MC4wMHwyMTYuMDA=)'>
+<polyline points='25.76,187.70 25.76,5.98 ' style='stroke-width: 0.85; stroke-linecap: butt;' />
+<text x='21.73' y='164.64' text-anchor='end' style='font-size: 8.10px; font-family: "Helvetica";' textLength='15.75px' lengthAdjust='spacingAndGlyphs'>PC1</text>
+<text x='21.73' y='121.38' text-anchor='end' style='font-size: 8.10px; font-family: "Helvetica";' textLength='15.75px' lengthAdjust='spacingAndGlyphs'>PC2</text>
+<text x='21.73' y='78.11' text-anchor='end' style='font-size: 8.10px; font-family: "Helvetica";' textLength='15.75px' lengthAdjust='spacingAndGlyphs'>PC3</text>
+<text x='21.73' y='34.84' text-anchor='end' style='font-size: 8.10px; font-family: "Helvetica";' textLength='15.75px' lengthAdjust='spacingAndGlyphs'>PC4</text>
+<polyline points='23.52,161.74 25.76,161.74 ' style='stroke-width: 0.85; stroke-linecap: butt;' />
+<polyline points='23.52,118.48 25.76,118.48 ' style='stroke-width: 0.85; stroke-linecap: butt;' />
+<polyline points='23.52,75.21 25.76,75.21 ' style='stroke-width: 0.85; stroke-linecap: butt;' />
+<polyline points='23.52,31.94 25.76,31.94 ' style='stroke-width: 0.85; stroke-linecap: butt;' />
+<polyline points='25.76,187.70 354.02,187.70 ' style='stroke-width: 0.85; stroke-linecap: butt;' />
+<polyline points='29.77,189.95 29.77,187.70 ' style='stroke-width: 0.85; stroke-linecap: butt;' />
+<polyline points='136.75,189.95 136.75,187.70 ' style='stroke-width: 0.85; stroke-linecap: butt;' />
+<polyline points='243.72,189.95 243.72,187.70 ' style='stroke-width: 0.85; stroke-linecap: butt;' />
+<polyline points='350.70,189.95 350.70,187.70 ' style='stroke-width: 0.85; stroke-linecap: butt;' />
+<text x='29.77' y='197.54' text-anchor='middle' style='font-size: 8.10px; font-family: "Helvetica";' textLength='18.44px' lengthAdjust='spacingAndGlyphs'>-0.50</text>
+<text x='136.75' y='197.54' text-anchor='middle' style='font-size: 8.10px; font-family: "Helvetica";' textLength='18.44px' lengthAdjust='spacingAndGlyphs'>-0.25</text>
+<text x='243.72' y='197.54' text-anchor='middle' style='font-size: 8.10px; font-family: "Helvetica";' textLength='15.75px' lengthAdjust='spacingAndGlyphs'>0.00</text>
+<text x='350.70' y='197.54' text-anchor='middle' style='font-size: 8.10px; font-family: "Helvetica";' textLength='15.75px' lengthAdjust='spacingAndGlyphs'>0.25</text>
+<text x='189.89' y='208.03' text-anchor='middle' style='font-size: 9.00px; font-family: "Helvetica";' textLength='233.27px' lengthAdjust='spacingAndGlyphs'>Pooled within-cancer slope (PC ~ SCNA burden)  [95% CI]</text>
+</g>
+</g>
+</svg>

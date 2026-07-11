@@ -1,0 +1,13 @@
+"cancer_type","r_burden_vs_AS"
+"BLCA",0.614
+"BRCA",0.676
+"COAD",0.85
+"GBM",0.609
+"HNSC",0.796
+"KIRC",0.804
+"LAML",0.888
+"LUAD",0.718
+"LUSC",0.492
+"OV",0.486
+"READ",0.85
+"UCEC",0.896

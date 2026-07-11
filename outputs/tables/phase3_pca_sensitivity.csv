@@ -1,0 +1,9 @@
+"variant","PC","abs_r","mixed_p"
+"unscaled (covariance)","PC1",0.329,5.18e-74
+"unscaled (covariance)","PC2",0.209,0.00379
+"scaled (correlation)","PC1",0.288,3.28e-24
+"scaled (correlation)","PC2",0.246,2.92e-107
+"top 2000 var genes","PC1",0.322,4.99e-08
+"top 2000 var genes","PC2",0.245,2.2e-05
+"top 5000 var genes","PC1",0.299,5.52e-43
+"top 5000 var genes","PC2",0.045,5.03e-20
